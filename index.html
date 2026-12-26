@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Youba Mokhtari, étudiant en informatique. Découvrez ses projets en développement, bases de données et réseaux.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Youba Mokhtari | Portfolio informatique</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil"><span class="brand-mark">YM</span><span>Youba Mokhtari</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#formation">Formation</a>
+        <a class="nav-contact" href="#contact">Me contacter <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO · INFORMATIQUE</p>
+        <h1>Construire, apprendre<br>et <span class="gradient-text">résoudre.</span></h1>
+        <p class="hero-description">Je suis Youba Mokhtari, étudiant en informatique. Je développe des applications, travaille avec les bases de données et explore les réseaux informatiques.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projets">Découvrir mes projets <span>↘</span></a>
+          <a class="button button-secondary" href="https://github.com/YoubaMokhtari" target="_blank" rel="noreferrer">Mon GitHub <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>04</strong><span>Projets publiés</span></div>
+          <div><strong>2027</strong><span>Diplôme visé</span></div>
+          <div><strong>FR</strong><span>Portfolio en français</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration abstraite informatique">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="hero-core"><span>YM</span><small>INFORMATIQUE</small></div>
+        <div class="float-card card-code"><span class="mini-dot"></span> Java · Python</div>
+        <div class="float-card card-db"><span class="mini-icon">▦</span> Bases de données</div>
+        <div class="float-card card-network"><span class="mini-icon">⌘</span> Réseaux</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="apropos">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">01 / À PROPOS</p>
+          <h2>Curieux par nature,<br><span class="muted">motivé par la pratique.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>Actuellement étudiant en informatique à l’Université Abderrahmane-Mira de Béjaïa, je développe mes compétences à travers des projets pratiques en programmation, gestion de données et réseaux.</p>
+          <p>J’aime transformer un besoin concret en une solution fonctionnelle, comprendre comment les systèmes communiquent et améliorer progressivement la qualité de mon travail.</p>
+          <div class="about-tags"><span>Apprentissage continu</span><span>Résolution de problèmes</span><span>Travail par projets</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="competences">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / COMPÉTENCES</p><h2>Mes outils de travail</h2></div>
+        <p class="section-intro">Des technologies utilisées dans mes projets universitaires et personnels.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programmation</h3><p>Java · Python · PHP</p><span class="skill-line"><i style="width:78%"></i></span></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Bases de données</h3><p>MySQL · SQLite · SQL</p><span class="skill-line"><i style="width:74%"></i></span></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Réseaux</h3><p>Cisco Packet Tracer · VLAN · ACL</p><span class="skill-line"><i style="width:68%"></i></span></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Outils</h3><p>Git · GitHub · VS Code</p><span class="skill-line"><i style="width:72%"></i></span></article>
+      </div>
+      <p class="small-note">Les niveaux visuels représentent une auto-évaluation indicative et non une certification.</p>
+    </section>
+
+    <section class="section projects-section" id="projets">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / PROJETS</p><h2>Du concret, du code.</h2></div>
+          <p class="section-intro">Une sélection de projets disponibles sur GitHub. Chaque dépôt contient les fichiers et les informations du projet.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <div class="project-top"><span class="project-number">01</span><span class="project-type">Application desktop</span><span class="project-symbol">▣</span></div>
+            <h3>Gestion d’hôtel</h3>
+            <p>Application de gestion hôtelière avec interface Java Swing et base de données MySQL pour organiser les chambres, clients, réservations et paiements.</p>
+            <div class="tech-list"><span>Java</span><span>Swing</span><span>MySQL</span><span>JDBC</span></div>
+            <a class="project-link" href="https://github.com/YoubaMokhtari/gestion_hotel_java" target="_blank" rel="noreferrer">Voir le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">02</span><span class="project-type">Application web</span><span class="project-symbol">⌘</span></div>
+            <h3>Gestion de stock</h3>
+            <p>Application web de gestion de stock développée avec PHP et MySQL.</p>
+            <div class="tech-list"><span>PHP</span><span>MySQL</span></div>
+            <a class="project-link" href="https://github.com/YoubaMokhtari/gestion-stock-php" target="_blank" rel="noreferrer">Voir le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">03</span><span class="project-type">Infrastructure réseau</span><span class="project-symbol">⌁</span></div>
+            <h3>Conception réseau d’entreprise</h3>
+            <p>Projet de conception et de configuration d’un réseau d’entreprise avec segmentation VLAN, routage et règles ACL.</p>
+            <div class="tech-list"><span>Packet Tracer</span><span>VLAN</span><span>ACL</span></div>
+            <a class="project-link" href="https://github.com/YoubaMokhtari/conception-reseau-entreprise" target="_blank" rel="noreferrer">Voir le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">04</span><span class="project-type">Application Python</span><span class="project-symbol">◷</span></div>
+            <h3>Gestionnaire de dépenses</h3>
+            <p>Application en ligne de commande pour enregistrer, consulter, catégoriser et analyser des dépenses personnelles avec stockage SQLite.</p>
+            <div class="tech-list"><span>Python</span><span>SQLite</span></div>
+            <a class="project-link" href="https://github.com/YoubaMokhtari/gestionnaire-de-depenses-python" target="_blank" rel="noreferrer">Voir le dépôt <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="formation">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 / FORMATION</p><h2>Mon parcours</h2></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-date">2024 — 2027</span><div><h3>Licence en informatique</h3><p>Université Abderrahmane-Mira de Béjaïa · Faculté des Sciences Exactes</p><span class="timeline-label">En cours</span></div></div>
+        <div class="timeline-item"><span class="timeline-date">2023</span><div><h3>Baccalauréat — Sciences expérimentales</h3><p>Moyenne générale : 15,83 / 20</p></div></div>
+      </div>
+      <div class="language-row"><div><p class="eyebrow">LANGUES</p><h3>Communication</h3></div><div class="language-pills"><span>Arabe</span><span>Français · TCF B2</span><span>Anglais</span></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>Un projet ou une opportunité ?<br><span class="muted">Échangeons.</span></h2>
+        <p>Retrouvez mon travail et contactez-moi via mon profil GitHub.</p>
+        <a class="button button-primary" href="https://github.com/YoubaMokhtari" target="_blank" rel="noreferrer">Visiter mon GitHub <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#accueil"><span class="brand-mark">YM</span><span>Youba Mokhtari</span></a><p>© <span id="year"></span> · Portfolio personnel</p><a href="#accueil">Retour en haut ↑</a></div>
+  </footer>
+</body>
+</html>
